@@ -17,7 +17,7 @@
 
 ## About
 
-I am an **AI researcher and engineer** at the **Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)**.
+I am an **AI researcher** at the **Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)**.
 I work on perception that connects **what a model sees, what it reads and the 3D world both come from**: vision-language
 models that ground language in images and scenes, and geometric methods that recover structure from images and video.
 I care about systems that are accurate, and also **grounded, efficient and honest about their uncertainty**.
